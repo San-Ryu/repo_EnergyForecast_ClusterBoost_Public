@@ -4,3 +4,6 @@ data_KMA_ASOS
 
 ## Catboost Tmp 제외
 Src_Energy_Method02\catboost_info\
+
+## macOS local metadata
+.DS_Store
